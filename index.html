@@ -1,0 +1,722 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ROYAL LOVE LETTER | إلى أميرتي ريم</title>
+    
+    <!-- الخطوط -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Cairo:wght@400;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+
+    <style>
+        /* ================= المتغيرات والألوان ================= */
+        :root {
+            --velvet-black: #16090E;
+            --royal-burgundy: #310D1C;
+            --glass-wine: #572B42;
+            --champagne-gold: #C9A45C;
+            --light-gold: #EDDAA9;
+            --royal-ivory: #F4EAD8;
+            --paper-beige: #F1E7D5;
+            --letter-brown: #492B31;
+        }
+
+        /* ================= إعدادات عامة والخلفية النقطية ================= */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: var(--velvet-black);
+            color: var(--royal-ivory);
+            font-family: 'Cairo', sans-serif;
+            overflow-x: hidden;
+            position: relative;
+            background-image: 
+                radial-gradient(circle at 50% 0%, var(--royal-burgundy) 0%, transparent 70%),
+                radial-gradient(rgba(201, 164, 92, 0.15) 1px, transparent 1px);
+            background-size: 100% 100%, 30px 30px;
+            background-attachment: fixed;
+        }
+
+        /* نقط ذهبية متحركة في الخلفية */
+        .floating-dots {
+            position: fixed;
+            top: 0; left: 0; width: 100%; height: 100%;
+            pointer-events: none;
+            z-index: -1;
+            overflow: hidden;
+        }
+
+        .dot {
+            position: absolute;
+            background: var(--champagne-gold);
+            border-radius: 50%;
+            opacity: 0.4;
+            animation: floatUp 10s infinite linear;
+            box-shadow: 0 0 10px var(--champagne-gold);
+        }
+
+        @keyframes floatUp {
+            0% { transform: translateY(100vh) scale(0); opacity: 0; }
+            50% { opacity: 0.6; }
+            100% { transform: translateY(-10vh) scale(1.5); opacity: 0; }
+        }
+
+        h1, h2, h3 {
+            font-family: 'Amiri', serif;
+            color: var(--light-gold);
+            font-weight: 700;
+        }
+
+        .english {
+            font-family: 'Cormorant Garamond', serif;
+            letter-spacing: 2px;
+        }
+
+        /* ================= تأثير الزجاج الفاخر ================= */
+        .glass {
+            background: linear-gradient(135deg, rgba(255, 255, 255, 0.1), rgba(87, 43, 66, 0.2));
+            backdrop-filter: blur(25px) saturate(150%);
+            -webkit-backdrop-filter: blur(25px) saturate(150%);
+            border: 1px solid rgba(255, 255, 255, 0.15);
+            border-top: 1px solid rgba(255, 255, 255, 0.4);
+            border-left: 1px solid rgba(255, 255, 255, 0.2);
+            border-radius: 20px;
+            box-shadow: 
+                0 15px 35px rgba(0,0,0,0.5), 
+                inset 0 1px 0 rgba(255,255,255,0.2),
+                inset 0 0 20px rgba(201, 164, 92, 0.1);
+        }
+
+        /* ================= الأزرار ================= */
+        .btn {
+            display: inline-block;
+            background: linear-gradient(135deg, rgba(201, 164, 92, 0.15), rgba(49, 13, 28, 0.6));
+            border: 1px solid var(--champagne-gold);
+            color: var(--light-gold);
+            padding: 12px 28px;
+            border-radius: 12px;
+            font-size: 1.1rem;
+            cursor: pointer;
+            transition: all 0.4s ease;
+            text-decoration: none;
+            font-family: 'Cairo', sans-serif;
+            margin-top: 20px;
+            backdrop-filter: blur(10px);
+            box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+        }
+
+        .btn:hover {
+            background: linear-gradient(135deg, rgba(201, 164, 92, 0.3), rgba(49, 13, 28, 0.8));
+            box-shadow: 0 0 20px rgba(201, 164, 92, 0.4);
+            transform: translateY(-3px);
+        }
+
+        /* ================= القسم الأول: الدعوة الملكية ================= */
+        #intro {
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            position: relative;
+            padding: 20px;
+            transition: opacity 1s ease, visibility 1s ease;
+            z-index: 10;
+        }
+
+        .envelope-wrapper {
+            position: relative;
+            width: 300px;
+            height: 200px;
+            background: linear-gradient(135deg, rgba(87, 43, 66, 0.4), rgba(22, 9, 14, 0.8));
+            backdrop-filter: blur(15px);
+            border: 2px solid rgba(201, 164, 92, 0.5);
+            border-radius: 15px;
+            margin-bottom: 40px;
+            box-shadow: 0 25px 50px rgba(0,0,0,0.8), inset 0 0 20px rgba(201, 164, 92, 0.2);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            cursor: pointer;
+            transition: transform 0.4s ease, box-shadow 0.4s ease;
+        }
+
+        .envelope-wrapper:hover {
+            transform: scale(1.05) translateY(-5px);
+            box-shadow: 0 30px 60px rgba(0,0,0,0.9), inset 0 0 30px rgba(201, 164, 92, 0.4);
+        }
+
+        .wax-seal {
+            width: 70px;
+            height: 70px;
+            background: radial-gradient(circle, #EDDAA9, #C9A45C, #A98648);
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-family: 'Cormorant Garamond', serif;
+            font-weight: bold;
+            color: var(--velvet-black);
+            font-size: 1.4rem;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.6), inset 0 -2px 5px rgba(0,0,0,0.3);
+            border: 2px dashed var(--royal-ivory);
+        }
+
+        .crown-icon {
+            font-size: 2.5rem;
+            color: var(--champagne-gold);
+            margin-bottom: 10px;
+            text-shadow: 0 0 15px rgba(201, 164, 92, 0.6);
+        }
+
+        .intro-title {
+            font-size: 3rem;
+            margin-bottom: 10px;
+            text-shadow: 0 2px 10px rgba(201, 164, 92, 0.3);
+        }
+
+        .intro-subtitle {
+            font-size: 1.2rem;
+            color: var(--royal-ivory);
+            margin-bottom: 30px;
+            max-width: 500px;
+            line-height: 1.6;
+            text-shadow: 0 2px 5px rgba(0,0,0,0.5);
+        }
+
+        /* ================= الأقسام العامة ================= */
+        section {
+            padding: 80px 20px;
+            max-width: 1000px;
+            margin: 0 auto;
+            opacity: 0;
+            transform: translateY(30px);
+            transition: opacity 1s ease, transform 1s ease;
+            position: relative;
+            z-index: 5;
+        }
+
+        section.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 2.5rem;
+            margin-bottom: 40px;
+            color: var(--light-gold);
+            text-shadow: 0 0 15px rgba(201, 164, 92, 0.3);
+        }
+
+        /* ================= القسم الثاني: الرسالة الأولى ================= */
+        .letter-paper {
+            background-color: var(--paper-beige);
+            background-image: url('https://www.transparenttextures.com/patterns/rice-paper.png');
+            color: var(--letter-brown);
+            padding: 50px 40px;
+            border: 2px solid var(--champagne-gold);
+            border-radius: 4px;
+            position: relative;
+            box-shadow: 0 20px 50px rgba(0,0,0,0.7);
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .letter-paper::before {
+            content: '';
+            position: absolute;
+            top: 8px; left: 8px; right: 8px; bottom: 8px;
+            border: 1px solid rgba(201, 164, 92, 0.5);
+            pointer-events: none;
+        }
+
+        .letter-paper h3 {
+            color: var(--royal-burgundy);
+            font-size: 2rem;
+            margin-bottom: 20px;
+            text-align: center;
+        }
+
+        .letter-paper p {
+            font-size: 1.2rem;
+            line-height: 2;
+            margin-bottom: 15px;
+            text-align: justify;
+        }
+
+        /* ================= القسم الثالث: المفاجآت ================= */
+        .gifts-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+            margin-top: 40px;
+        }
+
+        .gift-card {
+            padding: 35px 25px;
+            text-align: center;
+            cursor: pointer;
+            transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        }
+
+        .gift-card:hover {
+            transform: translateY(-10px);
+            border-color: rgba(201, 164, 92, 0.8);
+            box-shadow: 
+                0 20px 40px rgba(0,0,0,0.6),
+                inset 0 0 20px rgba(201, 164, 92, 0.3);
+        }
+
+        .gift-icon {
+            font-size: 2.5rem;
+            color: var(--champagne-gold);
+            margin-bottom: 15px;
+            text-shadow: 0 0 10px rgba(201, 164, 92, 0.5);
+        }
+
+        .gift-title {
+            font-size: 1.4rem;
+            color: var(--light-gold);
+            margin-bottom: 10px;
+        }
+
+        /* ================= النوافذ المنبثقة ================= */
+        .modal-overlay {
+            position: fixed;
+            top: 0; left: 0; right: 0; bottom: 0;
+            background: rgba(22, 9, 14, 0.8);
+            backdrop-filter: blur(15px);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            opacity: 0;
+            visibility: hidden;
+            transition: all 0.4s ease;
+            z-index: 1000;
+            padding: 20px;
+        }
+
+        .modal-overlay.active {
+            opacity: 1;
+            visibility: visible;
+        }
+
+        .modal-content {
+            max-width: 500px;
+            width: 100%;
+            padding: 40px 30px;
+            text-align: center;
+            position: relative;
+            transform: scale(0.9);
+            transition: transform 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        }
+
+        .modal-overlay.active .modal-content {
+            transform: scale(1);
+        }
+
+        .modal-text {
+            font-size: 1.2rem;
+            line-height: 1.8;
+            color: var(--royal-ivory);
+            margin: 20px 0;
+        }
+
+        .close-btn {
+            position: absolute;
+            top: 15px; left: 15px;
+            background: none;
+            border: none;
+            color: var(--champagne-gold);
+            font-size: 1.5rem;
+            cursor: pointer;
+            transition: color 0.3s;
+        }
+
+        .close-btn:hover {
+            color: var(--light-gold);
+        }
+
+        /* ================= القسم الرابع: الذكريات ================= */
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 25px;
+        }
+
+        .gallery-item {
+            position: relative;
+            border: 1px solid rgba(201, 164, 92, 0.5);
+            border-radius: 15px;
+            overflow: hidden;
+            aspect-ratio: 1 / 1;
+            cursor: pointer;
+            transition: transform 0.4s ease, box-shadow 0.4s ease;
+            padding: 8px;
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(10px);
+        }
+
+        .gallery-item:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 30px rgba(201, 164, 92, 0.2);
+            border-color: var(--champagne-gold);
+        }
+
+        .gallery-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            border-radius: 10px;
+            transition: transform 0.6s ease;
+        }
+
+        .gallery-item:hover img {
+            transform: scale(1.1);
+        }
+
+        .gallery-caption {
+            position: absolute;
+            bottom: 8px; left: 8px; right: 8px;
+            background: rgba(22, 9, 14, 0.7);
+            backdrop-filter: blur(10px);
+            color: var(--light-gold);
+            padding: 12px;
+            text-align: center;
+            font-size: 1rem;
+            border-radius: 0 0 10px 10px;
+            border-top: 1px solid rgba(201, 164, 92, 0.3);
+        }
+
+        /* ================= نافذة تكبير الصور (Lightbox) ================= */
+        #imageViewer {
+            position: fixed;
+            top: 0; left: 0; width: 100%; height: 100%;
+            background: rgba(22, 9, 14, 0.95);
+            backdrop-filter: blur(10px);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            z-index: 2000;
+            opacity: 0;
+            visibility: hidden;
+            transition: opacity 0.3s ease;
+        }
+        #imageViewer.active {
+            opacity: 1;
+            visibility: visible;
+        }
+        #imageViewer img {
+            max-width: 90%;
+            max-height: 85%;
+            border: 3px solid var(--champagne-gold);
+            border-radius: 10px;
+            box-shadow: 0 0 30px rgba(201, 164, 92, 0.3);
+            transform: scale(0.9);
+            transition: transform 0.3s ease;
+        }
+        #imageViewer.active img {
+            transform: scale(1);
+        }
+
+        /* ================= القسم الخامس: الرسالة الأخيرة ================= */
+        #last-letter {
+            text-align: center;
+            padding-bottom: 120px;
+        }
+
+        .last-letter-content {
+            max-width: 750px;
+            margin: 0 auto;
+            font-size: 1.2rem;
+            line-height: 2;
+            color: var(--royal-ivory);
+            padding: 50px 40px;
+            border-radius: 20px;
+        }
+
+        .last-letter-content p {
+            margin-bottom: 20px;
+        }
+
+        .signature {
+            margin-top: 50px;
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 2.2rem;
+            color: var(--champagne-gold);
+            opacity: 0;
+            transition: opacity 2s ease;
+            text-shadow: 0 0 15px rgba(201, 164, 92, 0.5);
+        }
+
+        .signature.visible {
+            opacity: 1;
+        }
+
+        /* ================= الفوتر ================= */
+        footer {
+            text-align: center;
+            padding: 30px;
+            border-top: 1px solid rgba(201, 164, 92, 0.2);
+            font-size: 0.9rem;
+            color: rgba(244, 234, 216, 0.6);
+            backdrop-filter: blur(5px);
+        }
+
+        /* ================= إخفاء شاشة البداية ================= */
+        .hidden {
+            display: none !important;
+        }
+
+        /* ================= الهواتف ================= */
+        @media (max-width: 600px) {
+            .intro-title { font-size: 2.2rem; }
+            .letter-paper { padding: 35px 25px; }
+            .letter-paper p { font-size: 1.1rem; line-height: 1.8; }
+            .section-title { font-size: 2rem; }
+            .last-letter-content { padding: 30px 20px; }
+            .floating-dots { display: none; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- النقط الذهبية المتحركة في الخلفية -->
+    <div class="floating-dots" id="dots-container"></div>
+
+    <!-- الموسيقى الخلفية (حط اسم ملف الأغنية مكان music.mp3) -->
+    <audio id="bg-music" loop>
+        <source src="music.mp3" type="audio/mpeg">
+    </audio>
+
+    <!-- القسم الأول: الدعوة الملكية -->
+    <div id="intro">
+        <div class="envelope-wrapper" onclick="openInvitation()">
+            <div class="wax-seal">R & Y</div>
+        </div>
+        <div class="crown-icon">♕</div>
+        <h1 class="intro-title">إلى أميرتي ريم</h1>
+        <p class="intro-subtitle">هناك رسالة كُتبت لكِ وحدكِ، تحمل كلمات ربما تأخرت في قولها.</p>
+        <button class="btn" onclick="openInvitation()">افتحي دعوتكِ الخاصة</button>
+        <p style="margin-top: 30px; font-size: 0.9rem; color: var(--champagne-gold);" class="english">TO MY PRINCESS • BY YOUSEF</p>
+    </div>
+
+    <!-- باقي المحتوى -->
+    <div id="main-content" class="hidden">
+        
+        <!-- القسم الثاني: الرسالة الأولى -->
+        <section id="first-letter">
+            <div class="letter-paper">
+                <h3>قبل أن تبدئي...</h3>
+                <p>ريم...</p>
+                <p>يمكن تكوني في وقت من الأوقات حسّيتي إني مش بحبك، أو إني مش مهتم بيكي بالشكل اللي تستحقيه. ويمكن قلة كلامي أو عدم تعبيري عن اللي جوايا خلتك تسألي نفسك إذا كنتِ فعلًا مهمة عندي.</p>
+                <p>أنا مش هحاول أبرر ده، ولا هقولك إنك فهمتيني غلط. أنا عارف إن المشاعر محتاجة تتقال وتتثبت، وإن الاهتمام لازم يبان في التصرفات، مش يفضل مجرد إحساس جوايا.</p>
+                <p>لو قصّرت في إني أوصلك مكانتك عندي، فأنا آسف. زعلك مهم، وكلامك مهم، ومن حقك تحسي إنك متقدّرة ومسموعة.</p>
+            </div>
+        </section>
+
+        <!-- القسم الثالث: خمس مفاجآت -->
+        <section id="surprises">
+            <h2 class="section-title">خمس مفاجآت صغيرة</h2>
+            <div class="gifts-grid">
+                
+                <div class="glass gift-card" onclick="openModal('شيء أريدك معرفته', 'مش لازم أكون بعرف أعبّر طول الوقت علشان تكون مشاعري حقيقية، لكن ده مش عذر إني أسيبك محتارة. من حقك تسمعي وتشوفي الاهتمام.')">
+                    <div class="gift-icon">✉️</div>
+                    <h3 class="gift-title">شيء أريدك معرفته</h3>
+                    <p style="color: var(--royal-ivory); opacity: 0.8;">اضغطي لقراءة الرسالة</p>
+                </div>
+
+                <div class="glass gift-card" onclick="openModal('مكانتك عندي', 'وجودك مش تفصيلة عابرة في يومي. أنتِ إنسانة ليها مكانة، ومشاعرك تستحق مني احترامًا واهتمامًا واضحين.')">
+                    <div class="gift-icon">💎</div>
+                    <h3 class="gift-title">مكانتك عندي</h3>
+                    <p style="color: var(--royal-ivory); opacity: 0.8;">اضغطي لقراءة الرسالة</p>
+                </div>
+
+                <div class="glass gift-card" onclick="openModal('تفاصيل أحبها فيكِ', 'في تفاصيل صغيرة فيكي بتفرق؛ طريقتك في الكلام، ضحكتك، واهتمامك بالحاجات اللي يمكن غيرك ما ياخدش باله منها. التفاصيل دي جزء من الحكاية اللي بحبها.')">
+                    <div class="gift-icon">✨</div>
+                    <h3 class="gift-title">تفاصيل أحبها فيكِ</h3>
+                    <p style="color: var(--royal-ivory); opacity: 0.8;">اضغطي لقراءة الرسالة</p>
+                </div>
+
+                <div class="glass gift-card" onclick="openModal('كلمات لم أقلها', 'كان نفسي أقولك في أوقات كتير إنك غالية، وإن وجودك بيفرق، وإن سكوتي مش معناه إنك مش في بالي. كان لازم أقول ده بدل ما أسيبك تستنتجيه لوحدك.')">
+                    <div class="gift-icon">🗣️</div>
+                    <h3 class="gift-title">كلمات لم أقلها</h3>
+                    <p style="color: var(--royal-ivory); opacity: 0.8;">اضغطي لقراءة الرسالة</p>
+                </div>
+
+                <div class="glass gift-card" onclick="openModal('وعد من يوسف', 'مش هأوعدك بكلام كبير وخلاص. أوعدك إني أحاول أكون أوضح في تعبيري، وأسمعك باهتمام، وأخلي أفعالي هي اللي تثبت كلامي مع الوقت.')">
+                    <div class="gift-icon">🤝</div>
+                    <h3 class="gift-title">وعد من يوسف</h3>
+                    <p style="color: var(--royal-ivory); opacity: 0.8;">اضغطي لقراءة الرسالة</p>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- القسم الرابع: الذكريات -->
+        <section id="memories">
+            <h2 class="section-title">عالمنا الصغير</h2>
+            <div class="gallery-grid">
+                
+                <!-- الصورة الأولى (البداية) -->
+                <div class="gallery-item" onclick="viewImage(this)">
+                    <img src="https://i.postimg.cc/PxY5Q57H/file-00000000933881f4a99bbc2a72ddf0a1.png" alt="البداية">
+                    <div class="gallery-caption">البداية</div>
+                </div>
+
+                <!-- الصورة التانية (الضحكة) -->
+                <div class="gallery-item" onclick="viewImage(this)">
+                    <img src="https://i.postimg.cc/PJ0KsK4V/file-00000000190481f492a23bca403621f9.png" alt="الضحكة">
+                    <div class="gallery-caption">الضحكة</div>
+                </div>
+
+                <!-- الصورة التالتة (التفاصيل) -->
+                <div class="gallery-item" onclick="viewImage(this)">
+                    <img src="https://i.postimg.cc/Kzz51CpV/file-00000000fa1c81f48044e3f6bfd6fc11-(1).png" alt="التفاصيل">
+                    <div class="gallery-caption">التفاصيل</div>
+                </div>
+
+                <!-- الصورة الرابعة (حكايتنا مستمرة) -->
+                <div class="gallery-item" onclick="viewImage(this)">
+                    <img src="https://i.postimg.cc/vDR7ST8M/file-0000000073e081f4a4fa573020ca9ffb.png" alt="حكايتنا مستمرة">
+                    <div class="gallery-caption">حكايتنا مستمرة</div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- القسم الخامس: الرسالة الأخيرة -->
+        <section id="last-letter">
+            <h2 class="section-title">آخر رسالة... لكنها مش آخر الكلام</h2>
+            <div class="glass last-letter-content">
+                <p>ريم... عايز أقولك آسف.</p>
+                <p>آسف لو في وقت حسّيتي فيه إنك مش مهمة، أو إن وجودك مش فارق، أو إن مشاعري ناحيتك مش واضحة.</p>
+                <p>أنا عارف إن الحب مش مجرد كلمة تتقال، وإن الاهتمام مش مجرد وعد، وإنك مش المفروض تفضلي تدوري على دليل إنك غالية عندي.</p>
+                <p>أنا مش بطلب منك تنسي زعلك بمجرد ما تقرئي الرسالة، ولا إنك تصدقي كل كلمة من غير ما تشوفي أفعال.</p>
+                <p>كل اللي أتمناه إنك تعرفي إنك تستحقي اهتمامًا واضحًا، وتعبيرًا صادقًا، وشخصًا يحاول يفهمك بدل ما يسيبك محتارة. وأتمنى أكون الشخص اللي يثبتلك ده يومًا بعد يوم.</p>
+                
+                <div class="signature" id="signature">يوسف ❤️ <br><span style="font-size: 1rem; letter-spacing: 2px; font-family: 'Cormorant Garamond', serif;">TO MY PRINCESS</span></div>
+            </div>
+        </section>
+
+        <footer>
+            <p class="english">A LITTLE WORLD CREATED BY YOUSEF</p>
+        </footer>
+    </div>
+
+    <!-- النافذة المنبثقة للهدايا -->
+    <div class="modal-overlay" id="giftModal" onclick="closeModal(event)">
+        <div class="glass modal-content" onclick="event.stopPropagation()">
+            <button class="close-btn" onclick="closeModal()">✕</button>
+            <div class="crown-icon" style="font-size: 2rem;">♕</div>
+            <h3 id="modalTitle" style="color: var(--light-gold); margin-bottom: 10px; font-size: 1.8rem;">العنوان</h3>
+            <p id="modalText" class="modal-text">الرسالة هنا...</p>
+            <button class="btn" onclick="closeModal()">إغلاق</button>
+        </div>
+    </div>
+
+    <!-- نافذة عرض الصور -->
+    <div id="imageViewer" onclick="closeImage()">
+        <img id="expandedImage" src="" alt="صورة مكبرة">
+    </div>
+
+    <script>
+        // إنشاء النقط المتحركة
+        function createDots() {
+            const container = document.getElementById('dots-container');
+            const dotCount = 25;
+            for (let i = 0; i < dotCount; i++) {
+                const dot = document.createElement('div');
+                dot.classList.add('dot');
+                const size = Math.random() * 4 + 2; 
+                dot.style.width = `${size}px`;
+                dot.style.height = `${size}px`;
+                dot.style.left = `${Math.random() * 100}vw`;
+                const duration = Math.random() * 15 + 10;
+                dot.style.animationDuration = `${duration}s`;
+                dot.style.animationDelay = `${Math.random() * 10}s`;
+                container.appendChild(dot);
+            }
+        }
+        createDots();
+
+        // فتح الدعوة وتشغيل الموسيقى
+        function openInvitation() {
+            const intro = document.getElementById('intro');
+            const mainContent = document.getElementById('main-content');
+            const music = document.getElementById('bg-music');
+            
+            // تشغيل الموسيقى عند أول ضغطة
+            music.volume = 0.5; // تقدر تتحكم في الصوت من هنا
+            music.play().catch(function(error) {
+                console.log("المتصفح منع تشغيل الصوت التلقائي، لكن الموقع شغال عادي.");
+            });
+
+            intro.style.opacity = '0';
+            setTimeout(() => {
+                intro.classList.add('hidden');
+                mainContent.classList.remove('hidden');
+                window.scrollTo({ top: 0, behavior: 'smooth' });
+                checkScroll(); 
+            }, 1000);
+        }
+
+        // فتح وغلق الهدايا
+        function openModal(title, text) {
+            document.getElementById('modalTitle').innerText = title;
+            document.getElementById('modalText').innerText = text;
+            document.getElementById('giftModal').classList.add('active');
+        }
+
+        function closeModal(event) {
+            if (event && event.target !== event.currentTarget) return;
+            document.getElementById('giftModal').classList.remove('active');
+        }
+
+        // عرض الصور المكبرة (Lightbox)
+        function viewImage(element) {
+            const imgSrc = element.querySelector('img').src;
+            document.getElementById('expandedImage').src = imgSrc;
+            document.getElementById('imageViewer').classList.add('active');
+        }
+
+        function closeImage() {
+            document.getElementById('imageViewer').classList.remove('active');
+        }
+
+        // تأثيرات الظهور
+        function checkScroll() {
+            const sections = document.querySelectorAll('section');
+            const signature = document.getElementById('signature');
+
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('visible');
+                    }
+                });
+            }, { threshold: 0.15 });
+
+            sections.forEach(section => observer.observe(section));
+
+            const sigObserver = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        signature.classList.add('visible');
+                    }
+                });
+            }, { threshold: 0.5 });
+            
+            if(signature) sigObserver.observe(signature);
+        }
+    </script>
+</body>
+</html>
